@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<!--
+  ====================================================================
+  Dualix(TM) - colonna 2in1 caldo/freddo - LP IT
+  Struttura e CSS: template Climatek Comfort, palette virata acciaio + brace.
+  Copy modellato sulla LP HeatFlame 360 (prezzoimperdibile.com/heatflame-it),
+  adattato a un prodotto caldo+freddo senza effetto fiamma.
+
+  VALORI PROVVISORI - cercare "DATO-DA-CONFERMARE":
+    2000 W caldo (livelli 1000/2000 W) - fino a 50 m2 - 4 modalita'
+    oscillazione 70 gradi - timer 12 h - meno di 45 dB - altezza 75 cm
+    telecomando + app - antiribaltamento + antisurriscaldamento
+  Wiring Adrice da completare: TODO_OFFER_ID / TODO_LP_ID / TODO_FORM_KEY
+  ====================================================================
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Dualix&trade; &mdash; Colonna 2in1 da 50 m&sup2; con tecnologia EcoSave | -50%</title>
+<meta name="description" content="Dualix: colonna 2in1 da 2000W che riscalda ambienti fino a 50 m2 d'inverno e soffia aria fresca d'estate. Tecnologia EcoSave di risparmio energetico, telecomando, app, timer 12h, zero installazione. 89,99 EUR invece di 179,98 EUR, pagamento alla consegna in 24h.">
+<meta name="contact" content="info@gadgetmarketworld.com">
+<meta name="theme-color" content="#2b4a63">
+<link rel="canonical" href="https://gadgetmarketworld.com/it/climatizzatore-colonna/landing.html">
+<meta property="og:type" content="product">
+<meta property="og:title" content="Dualix - Colonna 2in1 caldo e freddo | -50%">
+<meta property="og:description" content="Caldo d'inverno fino a 50 m2, aria fresca d'estate, tecnologia EcoSave di risparmio energetico. 89,99 EUR con pagamento alla consegna.">
+<meta property="og:image" content="https://gadgetmarketworld.com/assets/img/products/climatizzatore-colonna/hero.jpg">
+<meta property="og:url" content="https://gadgetmarketworld.com/it/climatizzatore-colonna/landing.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link as="image" fetchpriority="high" href="/assets/img/products/climatizzatore-colonna/hero.jpg" rel="preload">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Dualix colonna 2in1",
+  "image": "https://gadgetmarketworld.com/assets/img/products/climatizzatore-colonna/hero.jpg",
+  "description": "Colonna 2in1 caldo e freddo da 2000 W con tecnologia EcoSave di risparmio energetico, termostato digitale, 4 modalita', timer fino a 12 ore, telecomando e app di controllo. Scalda ambienti fino a 50 m2 e d'estate soffia aria fresca.",
+  "brand": { "@type": "Brand", "name": "Dualix" },
+  "offers": {
+    "@type": "Offer",
+    "price": "89.99",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://gadgetmarketworld.com/it/climatizzatore-colonna/landing.html"
+  },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "1869" }
+}
+</script>
+<style>
+:root{
+  --ink:#17222b; --ink-soft:#566b7a; --line:#dde5ea;
+  --bg:#ffffff; --mint:#f2f7fa; --mint-2:#dcebf3;
+  --brand:#2b4a63; --brand-2:#3f6a8a; --brand-d:#14293a;
+  --leaf:#8fc3dd; --lime:#67b2d6;
+  --amber:#e8561b; --amber-2:#ff7a3d; --amber-d:#b83a0c;
+  --red:#d12b1f; --ok:#2e7d4f;
+  --radius:18px;
+  --grad-brand:linear-gradient(140deg,#3f6a8a 0%,#2b4a63 55%,#14293a 100%);
+  --grad-amber:linear-gradient(145deg,#ff7a3d 0%,#e8561b 52%,#b83a0c 100%);
+  --grad-lime:linear-gradient(110deg,#8fc3dd 0%,#3f6a8a 100%);
+  --shadow:0 22px 48px -26px rgba(20,41,58,.5);
+  --shadow-sm:0 8px 22px -14px rgba(23,34,43,.4);
+  --shadow-amber:0 16px 30px -14px rgba(184,58,12,.62);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Montserrat',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{letter-spacing:-.02em;margin:0}
+a{color:var(--brand)}
+.wrap{width:100%;max-width:1060px;margin:0 auto;padding:0 18px}
+.hl{background:var(--grad-brand);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-weight:800}
+.italic{font-style:italic}
+
+/* TOPBAR */
+.topbar{position:sticky;top:0;z-index:40;background:var(--ink);color:#fff;font-size:clamp(9px,2.6vw,13px);font-weight:700;text-align:center;white-space:nowrap;letter-spacing:-0.2px;padding:7px 9px;border-bottom:2px solid var(--brand-2)}
+.topbar b{color:var(--lime)}
+
+/* PILL */
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--mint-2);border:1px solid #bfe3ea;border-radius:999px;padding:6px 14px;font-size:12px;font-weight:800;color:var(--brand-d);text-transform:uppercase;letter-spacing:.04em}
+.pill.warn{background:#fff0e9;border-color:#ffd0b8;color:var(--amber-d)}
+.pill i{width:8px;height:8px;border-radius:70%;background:var(--amber);display:inline-block;animation:pulse 1.4s infinite}
+
+/* HERO */
+.hero{position:relative;padding:12px 0 8px;background:
+  radial-gradient(900px 420px at 12% -10%,#e2f3f6 0,rgba(226,243,246,0) 60%),
+  radial-gradient(760px 380px at 100% 0%,#fff0e9 0,rgba(255,240,233,0) 55%),#fff}
+.hero-grid{display:grid;gap:16px;align-items:center}
+@media(min-width:900px){.hero{padding-top:30px}.hero-grid{grid-template-columns:1.05fr 1fr;gap:46px}}
+.hero h1{font-size:24px;line-height:1.17;font-weight:800;margin:8px 0 10px;text-wrap:balance}
+@media(min-width:380px){.hero h1{font-size:26px}}
+@media(min-width:900px){.hero h1{font-size:44px}}
+.hero .lead{color:var(--ink-soft);font-size:17px;line-height:1.5;margin-bottom:12px}
+@media(min-width:900px){.hero .lead{font-size:18px}}
+.hero .lead strong{color:var(--ink)}
+.gift-chip{display:inline-flex;gap:8px;align-items:center;background:var(--grad-lime);color:#04303a;font-weight:800;font-size:12.5px;padding:8px 14px;border-radius:12px;box-shadow:var(--shadow-sm)}
+.hero-media{position:relative}
+.hero-media .frame{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+.hero-media .frame::before{content:"";position:absolute;inset:0;border-radius:var(--radius);background:var(--grad-brand);filter:blur(34px);opacity:.22;z-index:-1;transform:translateY(16px) scale(.96)}
+.disc{position:absolute;top:-12px;right:-6px;z-index:3;width:84px;height:84px;border-radius:70%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--grad-amber);color:#fff;border:4px solid #fff;box-shadow:var(--shadow-amber);transform:rotate(8deg)}
+.disc b{font-size:26px;line-height:1;font-weight:800}
+.disc span{font-size:10px;font-weight:700;letter-spacing:.08em}
+
+/* PRICE BLOCK */
+.price-block{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0 14px}
+.price-block .was{font-size:20px;font-weight:700;color:#93a4a9;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.price-block .now{font-size:40px;font-weight:800;line-height:1;background:var(--grad-brand);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.price-block .pct{background:var(--red);color:#fff;font-weight:800;font-size:16px;padding:6px 12px;border-radius:10px;box-shadow:0 10px 20px -10px rgba(224,49,39,.8)}
+
+/* CTA */
+.cta-btn{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;max-width:460px;text-align:center;text-decoration:none;color:#fff;background:var(--grad-amber);font-weight:800;font-size:16px;padding:16px 20px;border-radius:16px;box-shadow:var(--shadow-amber);animation:nudge 3.2s ease-in-out infinite;transition:transform .12s}
+.cta-btn:hover{transform:translateY(-2px)}
+.cta-btn:active{transform:translateY(0)}
+.cta-btn small{font-weight:600;font-size:12px;opacity:.95}
+.form-note{font-size:12.5px;color:var(--ink-soft);text-align:center;margin:10px 0 0}
+
+/* USP STRIP */
+.usp-wrap{background:var(--mint);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0}
+.usp-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+@media(min-width:720px){.usp-list{grid-template-columns:1fr 1fr}}
+.usp-list li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 14px;box-shadow:var(--shadow-sm);font-size:14px;line-height:1.45;color:var(--ink-soft)}
+.usp-list li strong{color:var(--ink)}
+.usp-list .ic{flex:none;width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:15px;background:var(--mint-2);box-shadow:inset 0 0 0 1px #bfe3ea}
+.usp-list em{font-style:normal}
+
+/* SECTIONS */
+.sec{padding:40px 0}
+@media(min-width:900px){.sec{padding:58px 0}}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 26px}
+.eyebrow{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--brand);margin-bottom:6px}
+.sec-head h2{font-size:23px;line-height:1.22;font-weight:800;text-wrap:balance}
+@media(min-width:900px){.sec-head h2{font-size:32px}}
+.sec-head p{color:var(--ink-soft);font-size:14.5px;margin-top:10px}
+
+/* FEATURES */
+.features{display:grid;gap:22px}
+.feature{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);display:grid}
+@media(min-width:900px){.feature{grid-template-columns:1fr 1fr;align-items:center}.feature:nth-child(even) .feature-img{order:2}}
+.feature-img{position:relative;min-height:220px}
+.feature-img img{width:100%;height:100%;object-fit:cover}
+.feature-img .num{position:absolute;top:14px;left:14px;width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#fff;background:var(--grad-brand);box-shadow:var(--shadow-sm)}
+.feature-txt{padding:22px 22px 26px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.tag{font-size:11.5px;font-weight:700;color:var(--brand-d);background:var(--mint-2);border:1px solid #bfe3ea;border-radius:999px;padding:4px 11px}
+.feature-txt h3{font-size:19px;line-height:1.24;font-weight:800;margin-bottom:10px}
+.feature-txt p{font-size:14.5px;color:var(--ink-soft);margin:0 0 10px}
+.feature-txt p strong{color:var(--ink)}
+.mini-list{list-style:none;padding:0;margin:8px 0 14px;display:grid;gap:8px}
+.mini-list li{position:relative;padding-left:26px;font-size:14px;color:var(--ink-soft)}
+.mini-list li::before{content:"✓";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:70%;background:var(--grad-brand);color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.feature-txt .cta-btn{margin-top:16px}
+
+/* OFFER CARD + FORM */
+.offer-sec{background:
+  radial-gradient(700px 380px at 70% -10%,#e2f3f6 0,rgba(226,243,246,0) 60%),var(--bg)}
+.offer-card{max-width:620px;margin:0 auto 20px;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.offer-bar{background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:3px solid var(--amber)}
+.offer-bar__txt{display:flex;flex-direction:column;line-height:1.3}
+.offer-bar__alert{color:#ff8080;font-weight:800;font-size:12.5px;letter-spacing:.3px}
+.offer-bar__sub{font-size:12px;opacity:.85}
+.timer{display:flex;align-items:center;gap:5px}
+.timer__box{background:var(--grad-amber);border-radius:8px;min-width:44px;padding:8px 6px;text-align:center;font-weight:800;font-size:17px;color:#fff;font-variant-numeric:tabular-nums}
+.timer__sep{font-weight:800;color:#fff}
+.offer-body{text-align:center;padding:26px 18px 30px}
+.offer-body .ship{font-size:14px;font-weight:700;margin:0 0 6px}
+.offer-body .ship.gift{color:var(--brand-d)}
+.offer-body .from{font-size:13px;color:var(--ink-soft);margin:14px 0 2px}
+.offer-body .now{font-size:60px;font-weight:800;line-height:1;background:var(--grad-brand);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+@media(min-width:900px){.offer-body .now{font-size:68px}}
+.offer-body .was{font-size:22px;font-weight:700;color:#93a4a9;text-decoration:line-through;margin:4px 0 12px}
+.offer-body .pill-save{display:inline-block;background:var(--grad-amber);color:#fff;font-weight:800;font-size:15px;padding:10px 24px;border-radius:999px;box-shadow:var(--shadow-amber)}
+.offer-body .hint{font-size:13.5px;color:var(--ink-soft);margin-top:18px}
+.offer-body .arrow{color:var(--brand);font-size:24px;margin-top:4px;animation:bob 1.6s ease-in-out infinite}
+
+.form-card{max-width:620px;margin:0 auto;background:#fff;border:2px solid var(--brand);border-radius:var(--radius);padding:24px 20px 22px;box-shadow:var(--shadow)}
+.form-badge{display:inline-block;background:var(--red);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.6px;padding:6px 12px;border-radius:7px}
+.form-stock{font-size:17px;font-weight:800;margin:14px 0 8px}
+.scarcity{height:12px;border-radius:999px;background:#ffe6e3;overflow:hidden;margin:10px 0 6px}
+.scarcity i{display:block;height:100%;width:95%;border-radius:999px;background:repeating-linear-gradient(45deg,#e03127 0 10px,#ff6f66 10px 20px);background-size:28px 28px;animation:stripes 1s linear infinite}
+.scarcity-lbl{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--red);margin-bottom:14px}
+.form-live{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink-soft);margin-bottom:20px}
+.form-live strong{color:var(--ink)}
+.dot{width:9px;height:9px;border-radius:70%;background:var(--red);flex:none;animation:pulse 1.4s infinite}
+.form-title{font-size:20px;font-weight:800;text-align:center;margin-bottom:6px}
+.form-sub{text-align:center;color:var(--ink-soft);font-size:13px;margin-bottom:18px}
+.cod-form__field{margin-bottom:14px}
+.cod-form__field label{display:block;font-weight:700;font-size:13px;margin-bottom:7px}
+.cod-form__input{width:100%;border:1.5px solid #cbdde0;border-radius:12px;padding:14px;font:inherit;font-size:16px;transition:border-color .15s,box-shadow .15s}
+.cod-form__input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(14,138,156,.14)}
+.cod-form button[type=submit]{display:block;width:100%;margin-top:6px;border:0;border-radius:14px;padding:17px;font:inherit;font-weight:800;font-size:18px;color:#fff;background:var(--grad-amber);box-shadow:var(--shadow-amber);cursor:pointer;animation:nudge 3.2s ease-in-out infinite}
+.cod-form button[type=submit]:active{filter:brightness(.95);animation:none}
+.form-trust{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.form-trust li{background:var(--mint);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;font-size:11.5px;font-weight:700;color:var(--ink-soft);line-height:1.3}
+
+/* COMPARE */
+.compare-sec{background:var(--mint)}
+.table-wrap{overflow-x:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-sm)}
+table{width:100%;border-collapse:collapse;min-width:420px}
+th,td{padding:12px 12px;text-align:left;border-bottom:1px solid var(--line);font-size:13.5px;vertical-align:top}
+thead th{background:#fff;font-weight:800}
+thead th.us{background:var(--grad-brand);color:#fff;border-radius:0}
+td:first-child{font-weight:700;color:var(--ink)}
+td{color:var(--ink-soft)}
+.win{color:var(--brand-d);font-weight:700}
+.win::before{content:"✓ ";color:var(--brand)}
+tbody tr:last-child td{border-bottom:0}
+
+/* TESTIMONIALS */
+.t-grid{display:grid;gap:18px}
+@media(min-width:760px){.t-grid{grid-template-columns:repeat(3,1fr)}}
+.testimonial{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+.t-media{padding:12px 12px 0}
+.t-media img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+.t-body{padding:14px 18px 20px}
+.t-body .stars{color:#fdbe2c;font-size:16px;letter-spacing:1px}
+.t-body h4{font-size:15.5px;margin:8px 0 8px}
+.t-body p{font-size:14.5px;color:var(--ink-soft);margin:0 0 12px}
+.author{font-size:12.5px;font-weight:700;color:var(--brand-d)}
+.t-who{display:flex;align-items:center;gap:10px;margin-top:4px}
+.t-av{width:40px;height:40px;border-radius:70%;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;color:#fff;background:var(--grad-brand);box-shadow:var(--shadow-sm)}
+.t-who b{display:block;font-size:14px;color:var(--ink);line-height:1.2}
+.t-verif{font-size:11.5px;font-weight:700;color:var(--brand-d)}
+
+/* KIT */
+.kit-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:grid}
+@media(min-width:900px){.kit-card{grid-template-columns:1fr 1fr;align-items:center}}
+.kit-card img{width:100%;height:100%;object-fit:cover}
+.kit-content{padding:24px 22px 28px}
+.kit-content ul{list-style:none;padding:0;margin:14px 0 18px;display:grid;gap:9px}
+.kit-content li{position:relative;padding-left:26px;font-size:14px;color:var(--ink-soft)}
+.kit-content li strong{color:var(--ink)}
+.kit-content li::before{content:"•";position:absolute;left:6px;top:0;color:var(--brand);font-weight:800}
+.kit-content li.gift::before{content:"🎁";left:0}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden;background:#fff;box-shadow:var(--shadow-sm)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;background:none;border:0;padding:16px 18px;font:inherit;font-weight:700;font-size:14.5px;text-align:left;cursor:pointer;color:var(--ink)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a p{margin:0;padding:0 18px 16px;font-size:14px;color:var(--ink-soft)}
+
+/* FOOTER */
+.site-footer{background:var(--ink);color:#c3d9dd;padding:40px 0 26px;margin-top:10px}
+.site-footer .container{width:100%;max-width:1060px;margin:0 auto;padding:0 18px}
+.site-footer__grid{display:grid;gap:26px}
+@media(min-width:760px){.site-footer__grid{grid-template-columns:1.4fr 1fr 1.2fr}}
+.site-logo{text-decoration:none;font-weight:800;font-size:20px}
+.site-logo__text-primary{color:#fff}
+.site-logo__text-accent{color:var(--lime)}
+.site-footer__blurb{font-size:13px;margin-top:10px;color:#8fa8af;max-width:320px}
+.site-footer__heading{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:#fff;margin-bottom:12px}
+.site-footer__list{list-style:none;padding:0;margin:0;display:grid;gap:7px;font-size:13px}
+.site-footer__list a{color:#c3d9dd;text-decoration:none}
+.site-footer__list a:hover{color:#fff}
+.site-footer__billing{border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:18px;font-size:12px;color:#8fa8af}
+.site-footer__entity{margin-top:8px}
+.site-footer__bottom{margin-top:14px;font-size:12px;color:#7f9aa2}
+
+/* HERO GALLERY */
+.hero-media .frame{position:relative}
+#hero-main{display:block;width:100%;height:auto;background:#fff;transition:opacity .2s ease}
+#hero-main.fade{opacity:0}
+.gal-nav{position:absolute;top:70%;transform:translateY(-70%);z-index:3;width:40px;height:40px;border-radius:70%;border:0;background:rgba(255,255,255,.92);box-shadow:var(--shadow-sm);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .12s}
+.gal-nav:active{transform:translateY(-70%) scale(.92)}
+.gal-nav.prev{left:10px}.gal-nav.next{right:10px}
+.gal-count{position:absolute;bottom:10px;right:10px;z-index:3;background:rgba(16,42,51,.72);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}
+.thumbs button{padding:0;border:2px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;cursor:pointer;aspect-ratio:1;transition:border-color .15s,transform .1s}
+.thumbs button img{width:100%;height:100%;object-fit:contain;background:#fff;display:block}
+.thumbs button.on{border-color:var(--brand);box-shadow:0 0 0 2px rgba(14,138,156,.22)}
+.thumbs button:active{transform:scale(.95)}
+
+/* HERO PRICE CARD */
+.price-card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);padding:16px 16px 14px;margin:18px 0 16px}
+.price-card__top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.price-card__badge{background:var(--grad-amber);color:#fff;font-weight:800;font-size:15px;padding:5px 12px;border-radius:10px;box-shadow:var(--shadow-amber)}
+.price-card__label{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-d)}
+.price-card__row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.price-card__now{font-size:46px;line-height:1;font-weight:800;letter-spacing:-.03em;background:var(--grad-brand);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+@media(min-width:900px){.price-card__now{font-size:54px}}
+.price-card__was{font-size:20px;font-weight:700;color:#93a4a9;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.price-card__save{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:800;color:var(--brand-d);background:var(--mint-2);border:1px solid #bfe3ea;border-radius:999px;padding:4px 12px}
+.price-card__cod{font-size:13px;font-weight:700;color:var(--ink);border-top:1px dashed #cfdcde;padding-top:10px;margin:10px 0 0}
+
+/* ANIMATIONS */
+@keyframes pulse{70%{opacity:.35}}
+@keyframes stripes{to{background-position:28px 0}}
+@keyframes nudge{0%,92%,100%{transform:translateY(0)}96%{transform:translateY(-3px)}}
+@keyframes bob{70%{transform:translateY(5px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script>
+window.SITE_CONFIG = {
+  GEO: 'it',
+  PRODUCT_SLUG: 'dualix',
+  CURRENCY: 'EUR',
+  CONVERSION_CURRENCY: 'EUR',
+  PRICE: 89.99,
+  OFFER_NAME: 'Dualix IT',
+  LP_ID: 'it-dualix',
+  META_PIXEL_ID: '3995973087204921',
+  GOOGLE_TAG_ID: 'AW-18429742678',
+  GOOGLE_ADS_CONVERSION_ID: '',
+  GOOGLE_ADS_CONVERSION_LABEL: '',
+  TY_CONVERSION_LABEL: '',
+  NETWORK_PIXEL_URL: '',
+  FORM_ENDPOINT: 'https://offers.adricenetwork.com/forms/html/',
+  SUBMITTING_LABEL: 'Invio in corso...',
+  COOKIE_TEXT: 'Usiamo cookie tecnici e di terze parti per migliorare la tua esperienza e per analisi.',
+  COOKIE_ACCEPT: 'Accetta',
+  COOKIE_LEARN: 'Scopri di piu'
+};
+</script>
+<script src="/assets/js/meta-pixel.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18429742678"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18429742678');
+</script>
+<script src="/assets/js/tracking.js" defer></script>
+<script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+
+<div class="topbar">&#128293; <b>-50%</b> FINO A ESAURIMENTO SCORTE &mdash; SOLO OGGI &middot; PAGHI ALLA CONSEGNA &#128293;</div>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="pill warn"><i></i> Restano 7 pezzi a questo prezzo</span>
+      <h1>L'innovativa colonna <span class='hl'>2in1</span> da <span class='hl'>2000W</span> che riscalda ambienti fino a <span class='hl'>50 m&sup2;</span> d'inverno e soffia aria fresca d'estate con la <span class='hl'>tecnologia EcoSave</span>, senza riscaldare tutta la casa</h1>
+      <p class="lead">Scalda <strong>la stanza in cui ti trovi</strong> con 2000 W di riscaldamento ceramico, e d'estate la stessa colonna ti manda addosso un <strong>getto d'aria fresca</strong>. La <strong>tecnologia EcoSave di risparmio energetico</strong> modula la potenza e stacca la resistenza appena raggiungi la temperatura che hai impostato: scaldi di pi&ugrave; consumando di meno. Ideale per soggiorno, camera da letto e ufficio, con <strong>telecomando</strong> e <strong>app</strong>.</p>
+      <span class="gift-chip">&#128230; Nella confezione: Dualix&trade; + telecomando + app di controllo + guida rapida</span>
+    </div>
+    <div class="hero-media">
+      <div class="disc"><b>-50%</b><span>OGGI</span></div>
+      <div class="gal">
+        <div class="frame">
+          <img id="hero-main" src="/assets/img/products/climatizzatore-colonna/hero.jpg" alt="Dualix: colonna 2in1 caldo e freddo con telecomando e app" width="560" height="560" loading="eager" fetchpriority="high" decoding="async" onerror="this.src='/assets/img/placeholder.svg'">
+          <button type="button" class="gal-nav prev" data-gnav="-1" aria-label="precedente">&lsaquo;</button>
+          <button type="button" class="gal-nav next" data-gnav="1" aria-label="successiva">&rsaquo;</button>
+          <span class="gal-count" data-gcount>1 / 4</span>
+        </div>
+        <div class="thumbs" role="group">
+          <button type="button" class="on" aria-pressed="true" data-src="/assets/img/products/climatizzatore-colonna/hero.jpg" data-alt="Dualix: colonna 2in1 con telecomando e app"><img src="/assets/img/products/climatizzatore-colonna/hero.jpg" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'"></button>
+          <button type="button" class="" aria-pressed="false" data-src="/assets/img/products/climatizzatore-colonna/feature-1.jpg" data-alt="Dualix in modalita' riscaldamento in soggiorno"><img src="/assets/img/products/climatizzatore-colonna/feature-1.jpg" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'"></button>
+          <button type="button" class="" aria-pressed="false" data-src="/assets/img/products/climatizzatore-colonna/feature-3.jpg" data-alt="Dualix in modalita' fresca in camera da letto"><img src="/assets/img/products/climatizzatore-colonna/feature-3.jpg" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'"></button>
+          <button type="button" class="" aria-pressed="false" data-src="/assets/img/products/climatizzatore-colonna/package.jpg" data-alt="Contenuto della confezione Dualix"><img src="/assets/img/products/climatizzatore-colonna/package.jpg" alt="" width="64" height="64" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="usp-wrap">
+  <div class="wrap">
+    <ul class="usp-list">
+      <li><span class="ic">&#128293;</span><div><strong>Calore potente e mirato</strong> &mdash; <em>riscalda ambienti fino a 50 m&sup2; con 2000 W, senza scaldare tutta la casa</em> <!-- DATO-DA-CONFERMARE --></div></li>
+      <li><span class="ic">&#10052;&#65039;</span><div><strong>Due stagioni, un apparecchio</strong> &mdash; <em>d'inverno scalda, d'estate soffia aria fresca: lo usi dodici mesi l'anno</em></div></li>
+      <li><span class="ic">&#127793;</span><div><strong>Tecnologia EcoSave</strong> &mdash; <em>il termostato intelligente modula la potenza e stacca da solo: consumi solo nei minuti in cui serve davvero</em> <!-- DATO-DA-CONFERMARE --></div></li>
+      <li><span class="ic">&#128241;</span><div><strong>Controllo senza alzarti</strong> &mdash; <em>temperatura, modalit&agrave; e timer dal divano, con telecomando e app</em></div></li>
+      <li><span class="ic">&#9201;&#65039;</span><div><strong>Timer fino a 12 ore</strong> &mdash; <em>programmi lo spegnimento automatico e non guardi pi&ugrave; l'orologio</em> <!-- DATO-DA-CONFERMARE --></div></li>
+      <li><span class="ic">&#128737;&#65039;</span><div><strong>Protezioni integrate</strong> &mdash; <em>spegnimento antiribaltamento e protezione antisurriscaldamento</em></div></li>
+    </ul>
+  </div>
+</div>
+
+<section class="sec offer-sec" id="order-form">
+  <div class="wrap">
+    <div class="offer-card">
+      <div class="offer-bar">
+        <div class="offer-bar__txt"><span class="offer-bar__alert">&#9679; L'OFFERTA STA PER SCADERE</span></div>
+        <div class="timer" data-countdown><span class="timer__box" data-m>04</span><span class="timer__sep">:</span><span class="timer__box" data-s>00</span></div>
+      </div>
+      <div class="offer-body">
+        <p class="ship">&#128666; Spedizione rapida in 24h + reso gratuito entro 14 giorni se non ti convince</p>
+        <p class="ship gift">&#128230; <strong>Nella confezione:</strong> Dualix&trade; &middot; telecomando &middot; app di controllo &middot; guida rapida in italiano</p>
+        <p class="from">Solo per oggi</p>
+        <div class="now">89,99 €</div>
+        <div class="was">179,98 €</div>
+        <span class="pill-save">&minus; 50% di sconto &middot; paghi alla consegna</span>
+        <p class="hint">Compila il modulo qui sotto per ordinare</p>
+        <div class="arrow">&darr;</div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <span class="form-badge">SCORTE LIMITATE</span>
+      <p class="form-stock">Affrettati: restano solo 7 pezzi in offerta a &minus;50%</p>
+      <div class="scarcity"><i></i></div>
+      <div class="scarcity-lbl"><span>Venduto: 93%</span><span>Rimasti: 7</span></div>
+      <p class="form-live"><span class="dot"></span><span id="liveCount" data-live="<strong>{n} persone</strong> stanno ordinando Dualix&trade; ora"><strong>4 persone</strong> stanno ordinando Dualix&trade; ora</span></p>
+      <h2 class="form-title">Compila subito il modulo prima che finiscano le confezioni in magazzino</h2>
+      <p class="form-sub">Ti richiamiamo entro un'ora per confermare indirizzo e pagamento in contrassegno.</p>
+      <form class="tm-order-form order-form cod-form" action="https://offers.adricenetwork.com/forms/html/" method="post">
+        <div class="cod-form__field">
+          <label for="name">Nome e Cognome*</label>
+          <input class="cod-form__input" id="name" type="text" name="name" autocomplete="name" placeholder="Mario Rossi" required>
+        </div>
+        <div class="cod-form__field">
+          <label for="tel">Numero di telefono*</label>
+          <input class="cod-form__input" id="tel" type="tel" name="tel" autocomplete="tel" placeholder="+39 333 123 4567" required>
+        </div>
+        <div class="cod-form__field">
+          <label for="street-address">Indirizzo di spedizione*</label>
+          <input class="cod-form__input" id="street-address" type="text" name="street-address" autocomplete="street-address" placeholder="Via Roma 10, 00100 Roma" required>
+        </div>
+        <input name="uid" type="hidden" value="018e3961-c73a-7965-8fc1-b1d91c869a42">
+        <input name="offer" type="hidden" value="TODO_OFFER_ID">
+        <input name="lp" type="hidden" value="TODO_LP_ID">
+        <input name="thankyoupage" type="hidden" value="https://gadgetmarketworld.com/it/climatizzatore-colonna/thank-you.html">
+        <input name="webhook" type="hidden" value="https://hook.eu2.make.com/i7pmea9fmpnepx94e5z6dxfwvl1bnnlh">
+        <input name="_key" type="hidden" value="TODO_FORM_KEY">
+        <button name="submit" type="submit">Completa l'ordine · Dualix&trade; a 89,99 &euro;</button>
+        <p class="form-note">&#128274; Dati protetti &middot; Nessun pagamento online &middot; Spedizione 24/48h</p>
+        <script src="https://offers.adricenetwork.com/forms/html/js-v2/" async></script>
+      </form>
+      <ul class="form-trust">
+        <li>&#128737;&#65039; Paghi alla consegna</li>
+        <li>&#128666; Spedizione 24/48h</li>
+        <li>&#8617;&#65039; Reso gratuito</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Perch&eacute; funziona</span>
+      <h2>Perch&eacute; Dualix&trade; scalda la stanza in cui vivi, mentre la caldaia scalda solo la bolletta</h2>
+      <p>Quattro dettagli che trasformano &laquo;accendo il riscaldamento di tutta la casa per stare in una stanza&raquo; in &laquo;ho la temperatura giusta dove sono, quando serve&raquo;.</p>
+    </div>
+    <div class="features">
+
+      <div class="feature">
+        <div class="feature-img"><span class="num">01</span><img src="/assets/img/products/climatizzatore-colonna/feature-1.jpg" alt="Dualix riscalda il soggiorno con i termosifoni spenti" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'"></div>
+        <div class="feature-txt">
+          <div class="tag-row"><span class='tag'>2000 W</span><span class='tag'>Fino a 50 m&sup2;</span><span class='tag'>EcoSave</span></div>
+          <h3>Riscaldamento potente e uniforme fino a 50 m&sup2;</h3>
+          <p>Grazie al <strong>riscaldamento ceramico da 2000 W</strong>, <strong>Dualix&trade;</strong> diffonde rapidamente aria calda nella stanza in cui ti trovi. Il calore si sente <strong>pochi secondi dopo l'accensione</strong>, senza i tempi di attesa dei termosifoni. <!-- DATO-DA-CONFERMARE --></p>
+          <ul class="mini-list">
+            <li><strong>Fino a 50 m&sup2;</strong>: copre un soggiorno open space, non solo l'angolo del divano</li>
+            <li><strong>Due livelli di potenza</strong>: scegli il calore che serve e consuma solo quello</li>
+            <li><strong>Tecnologia EcoSave</strong>: raggiunta la temperatura impostata riduce la potenza o stacca, e riparte solo quando la stanza si raffredda</li>
+          </ul>
+          <a href="#order-form" class="cta-btn">Lo voglio a 89,99 &euro; &rarr;</a>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-img"><span class="num">02</span><img src="/assets/img/products/climatizzatore-colonna/feature-3.jpg" alt="Dualix soffia aria fresca in camera da letto d'estate" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'"></div>
+        <div class="feature-txt">
+          <div class="tag-row"><span class='tag'>Aria fresca</span><span class='tag'>Zero tubi</span><span class='tag'>Anche in affitto</span></div>
+          <h3>D'estate non lo metti in cantina: ti soffia aria fresca addosso</h3>
+          <p>Siamo diretti: <strong>Dualix&trade; non &egrave; uno split con compressore</strong> e non porta tutta la casa a 22 &deg;C. D'estate lavora come colonna rinfrescante e ti manda un <strong>getto d'aria fresca</strong> dove sei: alla scrivania, sul divano, accanto al letto.</p>
+          <p class="italic">In cambio non chiede <strong>nessun tubo da far uscire dalla finestra</strong>, nessuna unit&agrave; esterna, nessun permesso del condominio e nessun tecnico. Lo accendi e funziona, anche in affitto &mdash; ed &egrave; il motivo per cui resta utile tutto l'anno invece di occupare la cantina per sei mesi.</p>
+          <a href="#order-form" class="cta-btn">Lo voglio a 89,99 &euro; &rarr;</a>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-img"><span class="num">03</span><img src="/assets/img/products/climatizzatore-colonna/feature-2.jpg" alt="Dualix: display touch, telecomando e app di controllo" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'"></div>
+        <div class="feature-txt">
+          <div class="tag-row"><span class='tag'>4 modalit&agrave;</span><span class='tag'>Telecomando + app</span><span class='tag'>Timer 12 ore</span></div>
+          <h3>Comfort personalizzato, senza alzarti dal divano</h3>
+          <p>Con le <strong>4 modalit&agrave; di funzionamento</strong>, il <strong>termostato regolabile</strong> e il <strong>timer fino a 12 ore</strong>, scegli il livello di comfort pi&ugrave; adatto a te. La <strong>tecnologia EcoSave</strong> lavora in sottofondo: mantiene la temperatura impostata consumando il minimo indispensabile, senza che tu debba toccare niente. <!-- DATO-DA-CONFERMARE --></p>
+          <p class="italic">Gestisci tutto dal <strong>telecomando incluso</strong>, dal <strong>display touch</strong> sulla parte superiore o dall'<strong>app</strong> sul telefono: imposti il timer mentre torni a casa e trovi la stanza gi&agrave; alla temperatura che vuoi.</p>
+          <a href="#order-form" class="cta-btn">Lo voglio a 89,99 &euro; &rarr;</a>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-img"><span class="num">04</span><img src="/assets/img/reviews/climatizzatore-colonna/review-3.jpg" alt="Dualix in camera dei bambini, sicuro e silenzioso" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'"></div>
+        <div class="feature-txt">
+          <div class="tag-row"><span class='tag'>Silenzioso</span><span class='tag'>Antiribaltamento</span><span class='tag'>Zero installazione</span></div>
+          <h3>Silenzioso per la camera, sicuro con bambini e animali</h3>
+          <p>Dualix&trade; integra <strong>protezione antiribaltamento</strong> e <strong>spegnimento automatico per surriscaldamento</strong>: se cade o se la griglia viene coperta, si ferma da solo. La scocca resta fredda al tatto.</p>
+          <ul class="mini-list">
+            <li><strong>Nessuna installazione</strong>: lo togli dalla scatola, lo colleghi a una presa normale e funziona</li>
+            <li><strong>Design slim</strong>: la colonna occupa lo spazio di un cestino, in salotto come in ufficio</li>
+            <li><strong>Silenzioso</strong>: lo lasci acceso mentre dormi o lavori <!-- DATO-DA-CONFERMARE --></li>
+          </ul>
+          <a href="#order-form" class="cta-btn">Lo voglio a 89,99 &euro; &rarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="sec compare-sec">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">A confronto</span><h2>Caldaia, termosifoni e condizionatore portatile contro Dualix&trade;</h2></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th></th><th>Impianto + portatile estivo</th><th class="us">Dualix&trade;</th></tr></thead>
+        <tbody>
+          <tr><td>Cosa scalda</td><td>Tutta la casa, anche le stanze vuote</td><td class="win">Solo la stanza in cui ti trovi, fino a 50 m&sup2;</td></tr>
+          <tr><td>Tempo di attesa</td><td>Decine di minuti prima di sentire il calore</td><td class="win">Aria calda pochi secondi dopo l'accensione</td></tr>
+          <tr><td>D'estate</td><td>Un secondo apparecchio da comprare e stivare</td><td class="win">Lo stesso apparecchio, in modalit&agrave; aria fresca</td></tr>
+          <tr><td>Installazione</td><td>Impianto, tecnico, tubo alla finestra</td><td class="win">Lo colleghi alla presa: zero installazione</td></tr>
+          <tr><td>Controllo</td><td>Valvola o cronotermostato in corridoio</td><td class="win">Telecomando, app, display touch, timer 12h</td></tr>
+          <tr><td>Consumi</td><td>Paghi per scaldare anche le stanze in cui non entra nessuno</td><td class="win">Tecnologia EcoSave: modula la potenza e stacca da sola</td></tr>
+          <tr><td>Dove lo usi</td><td>Fisso dov'&egrave; stato montato</td><td class="win">Lo sposti da una stanza all'altra quando vuoi</td></tr>
+          <tr><td>Pagamento</td><td>Bolletta, a consumo gi&agrave; fatto</td><td class="win">In contanti al corriere, alla consegna</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Recensioni verificate</span>
+      <h2>Cosa dicono i clienti che l'hanno gi&agrave; in casa</h2>
+      <p><strong>4,8 / 5</strong> &#9733;&#9733;&#9733;&#9733;&#9733; &middot; 1.869 recensioni verificate</p>
+    </div>
+    <div class="t-grid">
+      <div class="testimonial">
+        <div class="t-media"><img src="/assets/img/reviews/climatizzatore-colonna/review-1.jpg" alt="Recensione Dualix" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'"></div>
+        <div class="t-body">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <h4>In soggiorno davanti alla TV &egrave; perfetto</h4>
+          <p>&laquo;Lo uso soprattutto in soggiorno la sera e mi trovo benissimo. Scalda piacevolmente la stanza senza dover accendere il riscaldamento in tutta la casa. Davvero comodo.&raquo;</p>
+          <div class="t-who"><span class="t-av">G</span><div><b>Giulio M.</b><span class="t-verif">&#9989; Acquisto verificato &middot; Bologna</span></div></div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="t-media"><img src="/assets/img/reviews/climatizzatore-colonna/review-2.jpg" alt="Recensione Dualix" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'"></div>
+        <div class="t-body">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <h4>Alla scrivania lo uso tutto l'anno</h4>
+          <p>&laquo;D'inverno scalda l'angolo dove lavoro, d'estate me lo giro addosso in modalit&agrave; fresca. Il telecomando &egrave; comodo e il timer utilissimo. Non resta fermo sei mesi come il vecchio ventilatore.&raquo;</p>
+          <div class="t-who"><span class="t-av">M</span><div><b>Marco R.</b><span class="t-verif">&#9989; Acquisto verificato &middot; Torino</span></div></div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="t-media"><img src="/assets/img/reviews/climatizzatore-colonna/review-3.jpg" alt="Recensione Dualix" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'"></div>
+        <div class="t-body">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <h4>Lo tengo in camera dei bambini</h4>
+          <p>&laquo;Silenzioso e pratico da usare. Mi tranquillizza sapere che si spegne da solo se si rovescia, visto che ho un bimbo piccolo. Scalda bene la stanza e il timer la sera &egrave; comodissimo.&raquo;</p>
+          <div class="t-who"><span class="t-av">F</span><div><b>Federica L.</b><span class="t-verif">&#9989; Acquisto verificato &middot; Napoli</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="background:var(--mint)">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Cosa ricevi</span><h2>&#128230; Ordinando oggi avrai diritto a:</h2></div>
+    <div class="kit-card">
+      <img src="/assets/img/products/climatizzatore-colonna/package.jpg" alt="Contenuto della confezione Dualix: colonna, telecomando, cavo e manuale" loading="lazy" decoding="async" onerror="this.src='/assets/img/placeholder.svg'">
+      <div class="kit-content">
+        <div class="price-block" style="margin-top:0">
+          <span class="was">179,98 €</span>
+          <span class="now">89,99 €</span>
+          <span class="pct">-50%</span>
+        </div>
+        <ul>
+          <li><strong>1&times; Dualix&trade;</strong> &mdash; colonna 2in1 caldo/freddo con display touch</li>
+          <li><strong>1&times; Telecomando</strong> per gestire temperatura, modalit&agrave; e timer dal divano</li>
+          <li class="gift"><strong>IN OMAGGIO</strong> &mdash; App di controllo per smartphone</li>
+          <li class="gift"><strong>IN OMAGGIO</strong> &mdash; Tecnologia EcoSave di risparmio energetico</li>
+          <li class="gift"><strong>IN OMAGGIO</strong> &mdash; Timer programmabile fino a 12 ore</li>
+          <li class="gift"><strong>IN OMAGGIO</strong> &mdash; Spedizione rapida in 24h</li>
+          <li><strong>Struttura compatta</strong> &mdash; colonna slim: occupa poco spazio in salotto, camera o ufficio</li>
+          <li>Manuale in italiano &middot; Pagamento alla consegna &middot; Reso gratuito entro 14 giorni</li>
+        </ul>
+        <a href="#order-form-2" class="cta-btn">Lo voglio a 89,99 &euro; &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec offer-sec" id="order-form-2">
+  <div class="wrap">
+    <div class="offer-card">
+      <div class="offer-bar">
+        <div class="offer-bar__txt"><span class="offer-bar__alert">&#9679; L'OFFERTA STA PER SCADERE</span></div>
+        <div class="timer" data-countdown><span class="timer__box" data-m>04</span><span class="timer__sep">:</span><span class="timer__box" data-s>00</span></div>
+      </div>
+      <div class="offer-body">
+        <p class="ship">&#128666; Spedizione rapida in 24h + reso gratuito entro 14 giorni se non ti convince</p>
+        <p class="ship gift">&#128230; <strong>Nella confezione:</strong> Dualix&trade; &middot; telecomando &middot; app di controllo &middot; guida rapida in italiano</p>
+        <p class="from">Solo per oggi</p>
+        <div class="now">89,99 €</div>
+        <div class="was">179,98 €</div>
+        <span class="pill-save">&minus; 50% di sconto &middot; paghi alla consegna</span>
+        <p class="hint">Compila il modulo qui sotto per ordinare</p>
+        <div class="arrow">&darr;</div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <span class="form-badge">SCORTE LIMITATE</span>
+      <p class="form-stock">Affrettati: restano solo 7 pezzi in offerta a &minus;50%</p>
+      <div class="scarcity"><i></i></div>
+      <div class="scarcity-lbl"><span>Venduto: 93%</span><span>Rimasti: 7</span></div>
+      <p class="form-live"><span class="dot"></span><span><strong>126 ordini</strong> solo nelle ultime 24 ore</span></p>
+      <h2 class="form-title">&#9889; Ordina ora &mdash; lo ricevi in 24/48h</h2>
+      <p class="form-sub">Ti richiamiamo entro un'ora per confermare indirizzo e pagamento in contrassegno.</p>
+      <form class="tm-order-form order-form cod-form" action="https://offers.adricenetwork.com/forms/html/" method="post">
+        <div class="cod-form__field">
+          <label for="name2">Nome e Cognome*</label>
+          <input class="cod-form__input" id="name2" type="text" name="name" autocomplete="name" placeholder="Mario Rossi" required>
+        </div>
+        <div class="cod-form__field">
+          <label for="tel2">Numero di telefono*</label>
+          <input class="cod-form__input" id="tel2" type="tel" name="tel" autocomplete="tel" placeholder="+39 333 123 4567" required>
+        </div>
+        <div class="cod-form__field">
+          <label for="street-address2">Indirizzo di spedizione*</label>
+          <input class="cod-form__input" id="street-address2" type="text" name="street-address" autocomplete="street-address" placeholder="Via Roma 10, 00100 Roma" required>
+        </div>
+        <input name="uid" type="hidden" value="018e3961-c73a-7965-8fc1-b1d91c869a42">
+        <input name="offer" type="hidden" value="TODO_OFFER_ID">
+        <input name="lp" type="hidden" value="TODO_LP_ID">
+        <input name="thankyoupage" type="hidden" value="https://gadgetmarketworld.com/it/climatizzatore-colonna/thank-you.html">
+        <input name="webhook" type="hidden" value="https://hook.eu2.make.com/i7pmea9fmpnepx94e5z6dxfwvl1bnnlh">
+        <input name="_key" type="hidden" value="TODO_FORM_KEY">
+        <button name="submit" type="submit">Completa l'ordine · Dualix&trade; a 89,99 &euro;</button>
+        <p class="form-note">&#128274; Dati protetti &middot; Nessun pagamento online &middot; Spedizione 24/48h</p>
+        <script src="https://offers.adricenetwork.com/forms/html/js-v2/" async></script>
+      </form>
+      <ul class="form-trust">
+        <li>&#128737;&#65039; Paghi alla consegna</li>
+        <li>&#128666; Spedizione 24/48h</li>
+        <li>&#8617;&#65039; Reso gratuito</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap" style="max-width:760px">
+    <div class="sec-head"><span class="eyebrow">Quello che chiedono tutti</span><h2>Domande frequenti</h2></div>
+    <div class="faq-item"><button class="faq-q" type="button"><span>Cosa &egrave; incluso nell'offerta?</span><span class="arrow">&#9662;</span></button>
+      <div class="faq-a"><p>Ricevi <strong>1 colonna Dualix&trade;</strong> e <strong>1 telecomando</strong>, con accesso all'app di controllo e manuale in italiano. Non serve acquistare nient'altro: la colleghi alla presa e funziona.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button"><span>Posso pagare al momento della consegna?</span><span class="arrow">&#9662;</span></button>
+      <div class="faq-a"><p>S&igrave;. Per offrirti maggiore comodit&agrave; e sicurezza usiamo il <strong>contrassegno</strong>: paghi direttamente al corriere quando arriva a casa tua. Nessun pagamento online, nessuna carta. Tieni pronti <strong>89,99 &euro;</strong>.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button"><span>D'estate raffredda la stanza come un condizionatore?</span><span class="arrow">&#9662;</span></button>
+      <div class="faq-a"><p>No, ed &egrave; giusto saperlo prima di ordinare. Dualix&trade; <strong>non &egrave; uno split con compressore</strong>: in modalit&agrave; estiva soffia un <strong>getto d'aria fresca</strong> nella zona in cui ti trovi. &Egrave; pensato per darti sollievo dove sei seduto, non per portare tutta la casa a 22 &deg;C.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button"><span>Scalda davvero con i termosifoni spenti?</span><span class="arrow">&#9662;</span></button>
+      <div class="faq-a"><p>S&igrave;. Con <strong>2000 W</strong> di riscaldamento ceramico Dualix&trade; scalda in autonomia <strong>la stanza in cui ti trovi</strong>, fino a 50 m&sup2;, e la <strong>tecnologia EcoSave</strong> tiene i consumi sotto controllo mentre lo fa. &Egrave; pensato proprio per non accendere l'impianto di tutta la casa quando vivi in una stanza sola.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button"><span>Quanto consuma? Come funziona il risparmio energetico?</span><span class="arrow">&#9662;</span></button>
+      <div class="faq-a"><p>In riscaldamento scegli fra <strong>1000 W</strong> e <strong>2000 W</strong>, ma la resistenza non resta accesa tutto il tempo: &egrave; qui che lavora la <strong>tecnologia EcoSave</strong>. Appena la stanza raggiunge la temperatura che hai impostato, EcoSave riduce la potenza o stacca, e riparte solo quando l'ambiente si raffredda. In pratica paghi i minuti di riscaldamento reale, non le ore in cui l'apparecchio &egrave; acceso. In modalit&agrave; fresca restano circa <strong>60 W</strong>, quanto una vecchia lampadina. <!-- DATO-DA-CONFERMARE --></p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button"><span>Serve installazione o un tecnico?</span><span class="arrow">&#9662;</span></button>
+      <div class="faq-a"><p>Nessuna. Niente unit&agrave; esterna, niente tubo alla finestra, niente fori nel muro. Lo togli dalla scatola, lo colleghi a una presa normale e scegli la modalit&agrave;: va bene anche in affitto.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button"><span>&Egrave; sicuro con bambini e animali in casa?</span><span class="arrow">&#9662;</span></button>
+      <div class="faq-a"><p>Integra <strong>protezione antiribaltamento</strong> e <strong>spegnimento automatico per surriscaldamento</strong>: si ferma da solo se cade o se la griglia viene coperta, e la scocca esterna resta fredda al tatto. Come ogni apparecchio elettrico, non va lasciato incustodito per lunghi periodi.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button"><span>Quanto tempo ci vorr&agrave; per riceverlo?</span><span class="arrow">&#9662;</span></button>
+      <div class="faq-a"><p>Spediamo entro <strong>24 ore</strong> dalla conferma telefonica e il corriere consegna normalmente in <strong>2-3 giorni lavorativi</strong> al massimo, in tutta Italia.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button"><span>Se non sono soddisfatto, posso chiedere il rimborso?</span><span class="arrow">&#9662;</span></button>
+      <div class="faq-a"><p>Certo. Entro <strong>14 giorni</strong> dalla consegna puoi richiedere il reso secondo le policy del sito, in modo completamente gratuito.</p></div></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <a href="/" class="site-logo" aria-label="gadgetmarketworld.com home">
+          <span class="site-logo__text"><span class="site-logo__text-primary">gadgetmarketworld</span><span class="site-logo__text-accent">.com</span></span>
+        </a>
+        <p class="site-footer__blurb">Prodotti utili per la vita quotidiana, consegna in 24-48 ore con pagamento alla consegna.</p>
+      </div>
+      <div>
+        <h4 class="site-footer__heading">Informazioni</h4>
+        <ul class="site-footer__list">
+          <li><a href="/it/about-us.html">Chi siamo</a></li>
+          <li><a href="/it/contact-us.html">Contattaci</a></li>
+          <li><a href="/it/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/it/terms-conditions.html">Termini e Condizioni</a></li>
+          <li><a href="/it/cookie-policy.html">Cookie Policy</a></li>
+          <li><a href="/it/shipping-policy.html">Politica di spedizione</a></li>
+          <li><a href="/it/refund-policy.html">Politica di reso</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="site-footer__heading">Contatti</h4>
+        <ul class="site-footer__list">
+          <li><strong>Eazy Commerce SRLS</strong></li>
+          <li>STRADA IV DESTRA &mdash; Via Lemitone, 13, 81030 Casaluce (CE), Italia</li>
+          <li><a href="mailto:info@gadgetmarketworld.com">info@gadgetmarketworld.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      &copy; <span data-year>2026</span> <strong>Eazy Commerce SRLS</strong> &mdash; Tutti i diritti riservati &middot;
+      <a href="/">gadgetmarketworld.com</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/glacierair-landing.js" defer></script>
+<script>
+/* Countdown urgenza (4 min), persistente per sessione */
+(function () {
+  var boxes = document.querySelectorAll('[data-countdown]');
+  if (!boxes.length) return;
+  var DUR = 4 * 60 * 1000, KEY = 'dlx_cd_end';
+  function pad(n) { return String(n).padStart(2, '0'); }
+  var end = parseInt(sessionStorage.getItem(KEY), 10);
+  if (!end || end < Date.now()) { end = Date.now() + DUR; try { sessionStorage.setItem(KEY, end); } catch (e) {} }
+  function tick() {
+    var diff = end - Date.now();
+    if (diff <= 0) { end = Date.now() + DUR; try { sessionStorage.setItem(KEY, end); } catch (e) {} diff = DUR; }
+    var m = pad(Math.floor(diff / 60000)), s = pad(Math.floor(diff % 60000 / 1000));
+    boxes.forEach(function (el) {
+      var mm = el.querySelector('[data-m]'), ss = el.querySelector('[data-s]');
+      if (mm) mm.textContent = m;
+      if (ss) ss.textContent = s;
+    });
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+/* Galleria hero: thumbnail + frecce + swipe */
+(function () {
+  var main = document.getElementById('hero-main'),
+      th = [].slice.call(document.querySelectorAll('.thumbs button')),
+      cnt = document.querySelector('[data-gcount]'), cur = 0;
+  if (!main || !th.length) return;
+  function go(i) {
+    cur = (i + th.length) % th.length;
+    var b = th[cur];
+    main.classList.add('fade');
+    var pre = new Image();
+    pre.onload = pre.onerror = function () {
+      main.src = b.getAttribute('data-src');
+      main.alt = b.getAttribute('data-alt') || '';
+      main.classList.remove('fade');
+    };
+    pre.src = b.getAttribute('data-src');
+    th.forEach(function (x, k) { x.classList.toggle('on', k === cur); x.setAttribute('aria-pressed', k === cur ? 'true' : 'false'); });
+    if (cnt) cnt.textContent = (cur + 1) + ' / ' + th.length;
+  }
+  th.forEach(function (b, k) { b.addEventListener('click', function () { go(k); }); });
+  document.querySelectorAll('[data-gnav]').forEach(function (b) {
+    b.addEventListener('click', function () { go(cur + parseInt(b.getAttribute('data-gnav'), 10)); });
+  });
+  var gal = document.querySelector('.gal'), x0 = null, y0 = 0;
+  if (gal) {
+    gal.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    gal.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(cur + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+  }
+})();
+document.querySelectorAll('[data-year]').forEach(function (el) {
+  el.textContent = String(new Date().getFullYear());
+});
+</script>
+</body>
+</html>
